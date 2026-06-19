@@ -1,0 +1,10 @@
+bin/
+target/
+.classpath
+.project
+.settings/
+*.class
+.DS_Store
+*.log
+dbprprties
+Student_*_Details.txt
